@@ -71,7 +71,11 @@ function Index() {
               <p className="course-subtitle">a ciência por trás das vendas Online</p>
             </div>
             <span className="section-accent-line" aria-hidden="true" />
-            <p className="course-intro">Assista ao vídeo abaixo e descubra como tudo funciona.</p>
+            <p className="course-sensitization">
+              Ganhar dinheiro pela internet, trabalhar de casa, conquistar sua independência financeira. Mesmo que você já tenha tentado, esse sonho não precisa ser abandonado.{" "}
+              <span className="course-sensitization-emphasis">Talvez o foco estivesse errado.</span>
+            </p>
+            <p className="course-intro">Assista ao vídeo abaixo e descubra uma nova perspectiva.</p>
           </div>
           <div className="vsl-section">
             <VslPlayer
@@ -84,6 +88,8 @@ function Index() {
           <ConversionBlock
             checkout={checkout}
             priceBRL={config.priceBRL}
+            compareAtPriceBRL={config.compareAtPriceBRL}
+            limitedSpotsCount={config.limitedSpotsCount}
             showTrust
             placement="vsl"
             onCheckoutClick={handleCheckoutClick}
@@ -97,6 +103,8 @@ function Index() {
           <ConversionBlock
             checkout={checkout}
             priceBRL={config.priceBRL}
+            compareAtPriceBRL={config.compareAtPriceBRL}
+            limitedSpotsCount={config.limitedSpotsCount}
             placement="curriculum"
             onCheckoutClick={handleCheckoutClick}
           />
