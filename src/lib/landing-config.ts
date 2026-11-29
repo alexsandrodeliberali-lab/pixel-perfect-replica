@@ -1,4 +1,3 @@
-import bannerHero from "@/assets/banner-hotmart-logo-original.jpg.asset.json";
 import videoCover from "@/assets/video-cover.jpg.asset.json";
 import institutionLogo from "@/assets/mental-fullness-logo.png.asset.json";
 
@@ -12,7 +11,7 @@ export const landingConfig = {
   supportEmail: "academy@mentalfullness.com.br" as string | null,
   privacyUrl: null as string | null,
   termsUrl: null as string | null,
-  bannerUrl: bannerHero.url as string | null,
+  bannerUrl: "/banner-mental-fullness.jpg" as string | null,
   videoThumbnailUrl: videoCover.url as string | null,
   videoThumbnailHasPlayIcon: false,
   logoUrl: institutionLogo.url as string | null,

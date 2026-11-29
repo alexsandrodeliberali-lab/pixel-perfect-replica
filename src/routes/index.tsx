@@ -56,8 +56,8 @@ function Index() {
                 className="course-banner"
                 src={config.bannerUrl}
                 alt="Banner oficial do treinamento Inteligência Comportamental"
-                width="1920"
-                height="640"
+                width="1024"
+                height="341"
                 fetchPriority="high"
               />
             </div>
@@ -72,8 +72,8 @@ function Index() {
             </div>
             <span className="section-accent-line" aria-hidden="true" />
             <p className="course-sensitization">
-              Ganhar dinheiro pela internet, trabalhar de casa, conquistar sua independência financeira. Mesmo que você já tenha tentado, esse sonho não precisa ser abandonado.{" "}
-              <span className="course-sensitization-emphasis">Talvez o foco estivesse errado.</span>
+              Ganhar dinheiro pela internet, trabalhar de casa e conquistar sua independência financeira. Ainda é possível.{" "}
+              <span className="course-sensitization-emphasis">Talvez só o foco esteja errado.</span>
             </p>
             <p className="course-intro">Assista ao vídeo abaixo e descubra uma nova perspectiva.</p>
           </div>

@@ -211,19 +211,19 @@
   color: oklch(0.865 0.006 248);
   font-size: 14.5px;
   font-weight: 400;
-  line-height: 1.56;
-  margin: 0 0 10px;
+  line-height: 1.52;
+  margin: 0 0 8px;
 }
 .course-sensitization-emphasis {
   color: var(--foreground);
-  font-weight: 500;
+  font-weight: 600;
 }
 .course-intro {
   color: oklch(0.92 0.004 248);
   font-size: 14.5px;
   font-weight: 400;
-  line-height: 1.48;
-  margin: 0 0 16px;
+  line-height: 1.45;
+  margin: 0 0 12px;
 }
 
 .vsl-section { width: 100%; }
@@ -393,7 +393,7 @@
     transparent 100%
   );
 }
-.curriculum-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
+.curriculum-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 8px; }
 .curriculum-title {
   color: var(--foreground);
   font-size: 21px;
@@ -449,7 +449,7 @@
   place-items: center;
   flex-shrink: 0;
 }
-.module-title { color: var(--foreground); font-size: 14px; font-weight: 450; line-height: 1.38; }
+.module-title { color: var(--foreground); font-size: 14px; font-weight: 500; line-height: 1.38; }
 .module-chevron {
   color: var(--detail);
   flex-shrink: 0;
@@ -624,7 +624,7 @@ a:focus-visible { outline: 2px solid var(--ring); outline-offset: 5px; border-ra
   .course-subtitle { font-size: 18px; }
   .course-sensitization,
   .course-intro { font-size: 15px; }
-  .course-intro { margin-bottom: 20px; }
+  .course-intro { margin-bottom: 14px; }
   .video-play-badge { width: 68px; height: 68px; }
   .purchase-section { padding-top: 28px; }
   .purchase-section--secondary { padding-top: 32px; }
