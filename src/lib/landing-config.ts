@@ -1,4 +1,4 @@
-import videoCover from "@/assets/video-cover.jpg.asset.json";
+import videoCover from "@/assets/vsl-cover.webp.asset.json";
 import institutionLogo from "@/assets/mental-fullness-logo.png.asset.json";
 
 // PENDENTE: substituir os campos null apenas pelos materiais e destinos oficiais.

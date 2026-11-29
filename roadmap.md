@@ -5,4 +5,5 @@
 - [x] Receber banner original e configurar vídeo e checkout oficiais fornecidos.
 - [x] Inserir logotipo original e ativar o e-mail de suporte recebidos.
 - [x] Substituir o banner principal pelo anexo oficial com logo.
+- [x] Substituir a capa do vídeo pela imagem oficial enviada, em 16:9 sem cortes.
 - [ ] Ativar documentos legais (aguardando conteúdos ou URLs oficiais).
