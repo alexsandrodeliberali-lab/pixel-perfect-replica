@@ -14,12 +14,12 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "a ciência por trás das vendas Online. Conheça o treinamento Inteligência Comportamental da Mental Fullness Academy.",
+          "a ciência por trás das Vendas Online. Conheça o treinamento Inteligência Comportamental da Mental Fullness Academy.",
       },
       { property: "og:title", content: "Inteligência Comportamental | Mental Fullness Academy" },
       {
         property: "og:description",
-        content: "a ciência por trás das vendas Online. Conheça o treinamento da Mental Fullness Academy.",
+        content: "a ciência por trás das Vendas Online. Conheça o treinamento da Mental Fullness Academy.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -71,7 +71,7 @@ function Index() {
                 Método IC,{" "}
                 <span className="course-title-line">Inteligência Comportamental</span>
               </h1>
-              <p className="course-subtitle">a ciência por trás das vendas Online</p>
+              <p className="course-subtitle">a ciência por trás das Vendas Online</p>
             </div>
             <span className="section-accent-line" aria-hidden="true" />
             <p className="course-sensitization">
