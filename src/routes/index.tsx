@@ -174,7 +174,7 @@ function Index() {
           )}
           <div className="institutional-identity">
             <p className="institutional-name">Mental Fullness Academy</p>
-            <p className="institutional-byline">Uma iniciativa Mental Fullness</p>
+            <p className="institutional-byline">uma iniciativa Mental Fullness</p>
           </div>
           <div className="legal-links">
             {config.privacyUrl ? (
