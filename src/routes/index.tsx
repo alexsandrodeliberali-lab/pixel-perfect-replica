@@ -78,7 +78,7 @@ function Index() {
               Ganhar dinheiro pela internet, trabalhar de casa e conquistar independência financeira.{" "}
               <strong className="course-sensitization-emphasis">Esse sonho é possível. Mas é preciso ter o foco certo.</strong>
             </p>
-            <p className="course-intro">No vídeo de apresentação abaixo, descubra como.</p>
+            <p className="course-intro">Assista o vídeo de apresentação abaixo, e, descubra como.</p>
           </div>
           <div className="vsl-section">
             <VslPlayer
