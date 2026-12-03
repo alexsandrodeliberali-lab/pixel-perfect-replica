@@ -67,15 +67,16 @@ function Index() {
         <div className="page-container">
           <div className="course-heading">
             <div className="course-identity">
-              <h1>Inteligência Comportamental</h1>
+              <h1>Método IC - Inteligência Comportamental</h1>
               <p className="course-subtitle">a ciência por trás das vendas Online</p>
             </div>
             <span className="section-accent-line" aria-hidden="true" />
             <p className="course-sensitization">
-              Ganhar dinheiro pela internet, trabalhar de casa e conquistar sua independência financeira. Ainda é possível.{" "}
-              <span className="course-sensitization-emphasis">Talvez só o foco esteja errado.</span>
+              Ganhar dinheiro pela internet, trabalhar de casa e conquistar independência financeira.
+              <br />
+              <strong className="course-sensitization-emphasis">Esse sonho é possível. Mas é preciso ter o foco certo.</strong>
             </p>
-            <p className="course-intro">Assista ao vídeo abaixo e descubra uma nova perspectiva.</p>
+            <p className="course-intro">Assista ao vídeo de apresentação e descubra como.</p>
           </div>
           <div className="vsl-section">
             <VslPlayer
@@ -99,6 +100,12 @@ function Index() {
 
       <section className="curriculum-band" aria-labelledby="curriculum-heading">
         <div className="page-container">
+          <section className="differential-section" aria-labelledby="differential-heading">
+            <h2 id="differential-heading">
+              Entender quem compra é o primeiro passo para <span className="differential-accent">vender</span>.
+            </h2>
+            <p>Antes de decidir o que vender, descubra o que as pessoas realmente querem comprar.</p>
+          </section>
           <CurriculumSection />
           <ConversionBlock
             checkout={checkout}
@@ -108,6 +115,25 @@ function Index() {
             placement="curriculum"
             onCheckoutClick={handleCheckoutClick}
           />
+        </div>
+      </section>
+
+      <section className="guarantee-section" aria-labelledby="guarantee-heading">
+        <div className="page-container">
+          <div className="guarantee-card">
+            <div className="guarantee-seal" aria-hidden="true">
+              <span className="guarantee-seal-top">GARANTIA</span>
+              <span className="guarantee-seal-number">7</span>
+              <span className="guarantee-seal-bottom">DIAS</span>
+            </div>
+            <div className="guarantee-copy">
+              <h2 id="guarantee-heading">Garantia de 7 dias</h2>
+              <p>
+                Assista o conteúdo e aplique no seu negócio. Se em até 7 dias você achar que não valeu, peça o reembolso pela
+                própria Hotmart e receba 100% do valor. Não precisa explicar o motivo.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 

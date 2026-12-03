@@ -638,6 +638,51 @@ a:focus-visible { outline: 2px solid var(--ring); outline-offset: 5px; border-ra
   .support-section { padding-block: 32px 36px; }
   .institutional-footer { padding-block: 32px 36px; }
 }
+.course-sensitization-emphasis { display: inline; }
+.course-sensitization + .course-intro { margin-top: calc(1.52em + 8px); }
+
+.differential-section {
+  background: var(--surface-navy, #071C38);
+  border: 1px solid oklch(1 0 0 / 7%);
+  border-radius: 12px;
+  padding: 22px 18px;
+  margin-bottom: 24px;
+  text-align: center;
+}
+.differential-section h2 { color: #fff; font-size: 19px; font-weight: 600; line-height: 1.3; letter-spacing: -0.02em; margin: 0 0 8px; }
+.differential-accent { color: var(--primary); }
+.differential-section p { color: oklch(0.86 0.006 248); font-size: 14px; font-weight: 400; line-height: 1.5; margin: 0; }
+
+.guarantee-section { background: var(--background); padding: 28px 0 8px; }
+.guarantee-card { display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center; }
+.guarantee-seal {
+  flex-shrink: 0;
+  width: 104px; height: 104px; border-radius: 9999px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  background: linear-gradient(140deg, #0b3a6e 0%, #1f6f8b 50%, #68B83D 100%);
+  box-shadow: inset 0 0 0 3px oklch(1 0 0 / 14%), 0 10px 28px -16px oklch(0 0 0 / 70%);
+  color: #fff;
+}
+.guarantee-seal-top, .guarantee-seal-bottom { font-size: 10px; font-weight: 600; letter-spacing: 0.16em; line-height: 1; }
+.guarantee-seal-number { font-size: 40px; font-weight: 700; line-height: 1; margin: 3px 0 2px; }
+.guarantee-copy h2 { color: var(--foreground); font-size: 19px; font-weight: 600; margin: 0 0 6px; }
+.guarantee-copy p { color: oklch(0.865 0.006 248); font-size: 14.5px; line-height: 1.52; margin: 0; }
+
+@media (min-width: 640px) {
+  .differential-section { padding: 28px 32px; margin-bottom: 28px; }
+  .differential-section h2 { font-size: 23px; }
+  .differential-section p { font-size: 15px; }
+  .guarantee-section { padding: 36px 0 12px; }
+  .guarantee-card { flex-direction: row; align-items: center; gap: 28px; text-align: left; }
+  .guarantee-seal { width: 120px; height: 120px; }
+  .guarantee-seal-number { font-size: 46px; }
+  .guarantee-copy h2 { font-size: 21px; }
+  .guarantee-copy p { font-size: 15px; }
+}
+@media (min-width: 1024px) {
+  .banner-stage { padding-top: 24px; }
+  .banner-container { width: min(calc(100% - 128px), 832px); border-radius: 14px; overflow: hidden; }
+}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
