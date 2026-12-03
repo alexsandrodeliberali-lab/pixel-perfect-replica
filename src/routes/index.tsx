@@ -76,9 +76,9 @@ function Index() {
             <span className="section-accent-line" aria-hidden="true" />
             <p className="course-sensitization">
               Ganhar dinheiro pela internet, trabalhar de casa e conquistar independência financeira.{" "}
-              <strong className="course-sensitization-emphasis">Esse sonho é possível. Mas é preciso ter o foco certo.</strong>
+              <strong className="course-sensitization-emphasis">Esse sonho é possível. Mas é preciso ter o foco certo.</strong>{" "}
+              Assista o vídeo de apresentação abaixo, e, descubra como.
             </p>
-            <p className="course-intro">Assista o vídeo de apresentação abaixo, e, descubra como.</p>
           </div>
           <div className="vsl-section">
             <VslPlayer
