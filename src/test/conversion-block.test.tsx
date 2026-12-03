@@ -58,4 +58,21 @@ describe("Bloco de compra", () => {
     const link = screen.getByRole("link", { name: /Quero participar/i });
     expect(link.getAttribute("href")).toBe("https://pay.hotmart.com/T108646514R?checkoutMode=10");
   });
+
+  it("usa o texto Quero começar no segundo bloco de compra", () => {
+    render(
+      <ConversionBlock
+        checkout={landingConfig.checkoutUrl}
+        priceBRL={landingConfig.priceBRL}
+        compareAtPriceBRL={landingConfig.compareAtPriceBRL}
+        limitedSpotsCount={landingConfig.limitedSpotsCount}
+        ctaLabel="Quero começar"
+        placement="curriculum"
+        onCheckoutClick={() => {}}
+      />,
+    );
+
+    expect(screen.getByRole("link", { name: /Quero começar/i })).toBeTruthy();
+    expect(screen.queryByText("Quero participar")).toBeNull();
+  });
 });

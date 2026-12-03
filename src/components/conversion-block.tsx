@@ -8,6 +8,7 @@ interface ConversionBlockProps {
   compareAtPriceBRL: number;
   limitedSpotsCount: number;
   showTrust?: boolean;
+  ctaLabel?: string;
   placement: "vsl" | "curriculum";
   onCheckoutClick: (placement: "vsl" | "curriculum") => void;
 }
@@ -23,12 +24,13 @@ export function ConversionBlock({
   compareAtPriceBRL,
   limitedSpotsCount,
   showTrust = false,
+  ctaLabel = "Quero participar",
   placement,
   onCheckoutClick,
 }: ConversionBlockProps) {
   const label = (
     <>
-      <span>Quero participar</span>
+      <span>{ctaLabel}</span>
       <ArrowRight className="cta-arrow" size={18} strokeWidth={1.85} aria-hidden="true" />
     </>
   );

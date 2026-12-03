@@ -122,6 +122,7 @@ function Index() {
             priceBRL={config.priceBRL}
             compareAtPriceBRL={config.compareAtPriceBRL}
             limitedSpotsCount={config.limitedSpotsCount}
+            ctaLabel="Quero começar"
             placement="curriculum"
             onCheckoutClick={handleCheckoutClick}
           />
