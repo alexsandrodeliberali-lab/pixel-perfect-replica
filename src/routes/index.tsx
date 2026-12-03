@@ -138,7 +138,7 @@ function Index() {
               <span className="guarantee-seal-bottom">DIAS</span>
             </div>
             <div className="guarantee-copy">
-              <h2 id="guarantee-heading">
+              <h2 id="guarantee-heading" className="sr-only">
                 Garantia de <span className="guarantee-accent">7 dias</span>
               </h2>
               <p>
