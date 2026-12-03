@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { Mail } from "lucide-react";
+import { Brain, ChevronRight, Mail, TrendingUp, Users } from "lucide-react";
 import { ConversionBlock } from "@/components/conversion-block";
 import { CurriculumSection } from "@/components/curriculum-section";
 import { VslPlayer } from "@/components/vsl-player";
@@ -67,16 +67,18 @@ function Index() {
         <div className="page-container">
           <div className="course-heading">
             <div className="course-identity">
-              <h1>Método IC - Inteligência Comportamental</h1>
+              <h1>
+                Método IC,{" "}
+                <span className="course-title-line">Inteligência Comportamental</span>
+              </h1>
               <p className="course-subtitle">a ciência por trás das vendas Online</p>
             </div>
             <span className="section-accent-line" aria-hidden="true" />
             <p className="course-sensitization">
-              Ganhar dinheiro pela internet, trabalhar de casa e conquistar independência financeira.
-              <br />
+              Ganhar dinheiro pela internet, trabalhar de casa e conquistar independência financeira.{" "}
               <strong className="course-sensitization-emphasis">Esse sonho é possível. Mas é preciso ter o foco certo.</strong>
             </p>
-            <p className="course-intro">Assista ao vídeo de apresentação e descubra como.</p>
+            <p className="course-intro">No vídeo de apresentação abaixo, descubra como.</p>
           </div>
           <div className="vsl-section">
             <VslPlayer
@@ -101,9 +103,17 @@ function Index() {
       <section className="curriculum-band" aria-labelledby="curriculum-heading">
         <div className="page-container">
           <section className="differential-section" aria-labelledby="differential-heading">
+            <div className="differential-flow" aria-hidden="true">
+              <span className="differential-icon differential-icon--brain"><Brain size={20} strokeWidth={1.6} /></span>
+              <ChevronRight size={14} strokeWidth={1.6} className="differential-arrow" />
+              <span className="differential-icon differential-icon--people"><Users size={20} strokeWidth={1.6} /></span>
+              <ChevronRight size={14} strokeWidth={1.6} className="differential-arrow" />
+              <span className="differential-icon differential-icon--growth"><TrendingUp size={20} strokeWidth={1.6} /></span>
+            </div>
             <h2 id="differential-heading">
               Entender quem compra é o primeiro passo para <span className="differential-accent">vender</span>.
             </h2>
+            <span className="section-accent-line" aria-hidden="true" />
             <p>Antes de decidir o que vender, descubra o que as pessoas realmente querem comprar.</p>
           </section>
           <CurriculumSection />
@@ -127,7 +137,9 @@ function Index() {
               <span className="guarantee-seal-bottom">DIAS</span>
             </div>
             <div className="guarantee-copy">
-              <h2 id="guarantee-heading">Garantia de 7 dias</h2>
+              <h2 id="guarantee-heading">
+                Garantia de <span className="guarantee-accent">7 dias</span>
+              </h2>
               <p>
                 Assista o conteúdo e aplique no seu negócio. Se em até 7 dias você achar que não valeu, peça o reembolso pela
                 própria Hotmart e receba 100% do valor. Não precisa explicar o motivo.
