@@ -142,8 +142,8 @@ function Index() {
                 Garantia de <span className="guarantee-accent">7 dias</span>
               </h2>
               <p>
-                Assista o conteúdo e aplique no seu negócio. Se em até 7 dias você achar que não valeu, peça o reembolso pela
-                própria Hotmart e receba 100% do valor. Não precisa explicar o motivo.
+                Assista o conteúdo e aplique no seu negócio. Se em até 7 dias você achar que não valeu, peça o reembolso
+                e receba 100% do valor. Não precisa explicar o motivo.
               </p>
             </div>
           </div>
