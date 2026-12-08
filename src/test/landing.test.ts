@@ -12,11 +12,11 @@ describe("Regras do treinamento", () => {
   it("utiliza o e-mail oficial de suporte", () => {
     expect(landingConfig.supportEmail).toBe("academy@mentalfullness.com.br");
   });
-  it("oferece lançamento de R$ 47,00 (de R$ 149,39) limitado a 100 vagas", () => {
-    expect(landingConfig.priceBRL).toBe(47);
+  it("oferece lançamento de R$ 39,90 (de R$ 149,39) limitado a 100 vagas", () => {
+    expect(landingConfig.priceBRL).toBe(39.9);
     expect(landingConfig.compareAtPriceBRL).toBe(149.39);
     expect(landingConfig.limitedSpotsCount).toBe(100);
-    expect(formatPrice(landingConfig.priceBRL).replace(/\s/g, " ")).toBe("R$ 47,00");
+    expect(formatPrice(landingConfig.priceBRL).replace(/\s/g, " ")).toBe("R$ 39,90");
     expect(formatPrice(landingConfig.compareAtPriceBRL).replace(/\s/g, " ")).toBe("R$ 149,39");
   });
   it("preserva os parâmetros compatíveis de campanha no checkout", () => {

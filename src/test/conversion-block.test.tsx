@@ -24,7 +24,7 @@ describe("Bloco de compra", () => {
 
     expect(screen.getByText("Quero participar")).toBeTruthy();
     expect(screen.getByText("Lançamento")).toBeTruthy();
-    expect(screen.getByText(withText(normalize(formatPrice(47))))).toBeTruthy();
+    expect(screen.getByText(withText(normalize(formatPrice(39.9))))).toBeTruthy();
   });
 
   it("exibe o preço de comparação e o limite de vagas informado", () => {
