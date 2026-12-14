@@ -6,6 +6,7 @@ import { CurriculumSection } from "@/components/curriculum-section";
 import { VslPlayer } from "@/components/vsl-player";
 import { landingConfig as config } from "@/lib/landing-config";
 import { checkoutWithCampaign, emitLandingEvent } from "@/lib/landing";
+import { trackPixelOnce } from "@/lib/meta-pixel";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -40,6 +41,7 @@ function Index() {
   useEffect(() => {
     setCheckout(checkoutWithCampaign(config.checkoutUrl, window.location.search));
     emitLandingEvent("page_view", config.tracking.enabled);
+    trackPixelOnce(config.tracking.metaPixelId, "ViewContent", "/", { content_name: "Método IC" });
   }, []);
 
   const handleCheckoutClick = (placement: "vsl" | "curriculum") => {

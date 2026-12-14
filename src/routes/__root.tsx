@@ -4,6 +4,7 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
+  useLocation,
   HeadContent,
   Scripts,
   type ErrorComponentProps,
@@ -12,6 +13,8 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { trackPixelOnce } from "../lib/meta-pixel";
+import { landingConfig } from "../lib/landing-config";
 
 function NotFoundComponent() {
   return (
@@ -122,6 +125,11 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const pathname = useLocation({ select: (l) => l.pathname });
+
+  useEffect(() => {
+    trackPixelOnce(landingConfig.tracking.metaPixelId, "PageView", pathname);
+  }, [pathname]);
 
   return (
     <QueryClientProvider client={queryClient}>

@@ -16,7 +16,7 @@ export const landingConfig = {
   videoThumbnailHasPlayIcon: false,
   logoUrl: institutionLogo.url as string | null,
   tracking: {
-    metaPixelId: null as string | null,
+    metaPixelId: "909729911522512" as string | null,
     analyticsId: null as string | null,
     // Somente habilitar após integrar uma gestão de consentimento apropriada.
     enabled: false,

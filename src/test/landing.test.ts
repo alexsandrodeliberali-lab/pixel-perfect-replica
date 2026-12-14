@@ -40,9 +40,11 @@ describe("Regras do treinamento", () => {
     expect(youtubeId("https://www.youtube.com/watch?v=abcdefghijk")).toBe("abcdefghijk");
     expect(youtubeId("https://example.com/watch?v=abcdefghijk")).toBeNull();
   });
-  it("mantém rastreamento desativado sem configuração e consentimento", () => {
+  it("mantém eventos internos desativados", () => {
     expect(landingConfig.tracking.enabled).toBe(false);
-    expect(landingConfig.tracking.metaPixelId).toBeNull();
+  });
+  it("usa o Meta Pixel oficial 909729911522512", () => {
+    expect(landingConfig.tracking.metaPixelId).toBe("909729911522512");
   });
   it("distingue a origem do clique no checkout quando rastreamento está ativo", () => {
     const handler = vi.fn();
@@ -54,5 +56,16 @@ describe("Regras do treinamento", () => {
       placement: "curriculum",
     });
     window.removeEventListener("mental-fullness:event", handler);
+  });
+});
+import { hasTrackingConsent, pixelEventKey } from "@/lib/meta-pixel";
+describe("Meta Pixel", () => {
+  it("respeita recusa de cookies", () => {
+    expect(hasTrackingConsent("denied")).toBe(false);
+    expect(hasTrackingConsent(null)).toBe(true);
+  });
+  it("distingue eventos por página para evitar duplicidade", () => {
+    expect(pixelEventKey("PageView", "/")).toBe(pixelEventKey("PageView", "/"));
+    expect(pixelEventKey("PageView", "/")).not.toBe(pixelEventKey("ViewContent", "/"));
   });
 });

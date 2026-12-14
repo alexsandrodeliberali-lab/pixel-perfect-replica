@@ -33,3 +33,6 @@ use the editor.
 - Keep official assets, destinations, price and inactive tracking settings in `src/lib/landing-config.ts` so the page can be completed without changing presentation code.
 - Keep URL validation, campaign forwarding and formatting in browser-safe `src/lib/landing.ts` with focused rule tests; no backend is needed for this external-checkout page.
 - Render the sales experience at `/` and mount the YouTube iframe only after a visitor clicks; missing official inputs remain inactive rather than using invented content.
+
+## Meta Pixel
+- Pixel lives in `src/lib/meta-pixel.ts`: PageView from __root per pathname, ViewContent from `/`, both deduped by event+path; consent via fbq consent, revoked when localStorage `mf-cookie-consent` is "denied". Why: single init, no duplicates, consent-ready.
